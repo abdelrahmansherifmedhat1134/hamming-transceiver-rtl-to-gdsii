@@ -1,0 +1,23 @@
+# Local scratch from re-running simulations (committed logs/results are kept)
+ASIC_Project/Simulation/work/
+ASIC_Project/Simulation/transcript
+ASIC_Project/Simulation/vsim.wlf
+ASIC_Project/Simulation/golden_vectors.txt
+*.vcd
+*.vvp
+
+# Tool lock files
+.lock
+*.lock
+
+# LaTeX build artefacts
+Report_LaTeX/*.aux
+Report_LaTeX/*.toc
+Report_LaTeX/*.out
+Report_LaTeX/*.synctex.gz
+work/
+Simulation/
+transcript
+*.wlf
+*.vcd
+*_results.txt
